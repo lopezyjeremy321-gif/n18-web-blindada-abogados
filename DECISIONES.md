@@ -13,3 +13,14 @@
 | 2026-12-02 | Demo de referencia con los nombres ficticios de PP20 («Ceiba Immigration Law», «Techos Yaque Roofing») en lugar de «Despacho Rivera»/«Techos Cibao» de PP23. | Decisión de PP20: existen negocios reales con nombres parecidos. |
 | 2026-12-02 | Fuentes: Spectral 600, Mulish 400/700, Spline Sans Mono 500 (Fontsource vía jsDelivr, OFL-1.1). | No usadas en otros repos; Spectral da tono de documento legal. |
 | 2026-12-02 | Cabecera «ficha de inspección» granate y latón con sello «medido, no prometido». | Hallmark propio con datos reales; el lema resume el posicionamiento frente a agencias que prometen. |
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| Shielded website care plan | US$149/mes | https://www.creem.io/payment/prod_1WcSsSkAwfEwaCQBNdtebw |
+
