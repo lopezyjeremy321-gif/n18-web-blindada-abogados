@@ -1,0 +1,95 @@
+{
+ "fecha": "2026-12-02",
+ "estimador_caso": {
+  "pedido": "despacho, 5 páginas, 2 estados, hasta 10 páginas de contenido, perfil de Google, con plan",
+  "pagina": {
+   "montaje": "US$1.160",
+   "dias": "19 días hábiles",
+   "mensual": "US$149/mes",
+   "anio": "US$2.948"
+  },
+  "python": {
+   "montaje": 1160,
+   "a_medida": false,
+   "dias": 19,
+   "mensual": 149,
+   "primer_anio": 2948
+  }
+ },
+ "revisor": {
+  "malo": {
+   "pagina": {
+    "hallazgos": 7,
+    "faltan": 4,
+    "ok": false,
+    "resumen": "7 frases a revisar · faltan 4 avisos"
+   },
+   "python": {
+    "hallazgos": 7,
+    "faltan": 4,
+    "ok": false
+   }
+  },
+  "bueno": {
+   "pagina": {
+    "hallazgos": 0,
+    "faltan": 0,
+    "ok": true,
+    "resumen": "Sin frases de riesgo y con los avisos habituales. Aun así, lo revisa el abogado."
+   },
+   "python": {
+    "hallazgos": 0,
+    "faltan": 0,
+    "ok": true
+   }
+  },
+  "a_mano": {
+   "texto": "Somos especialistas en accidentes. Ganaremos su caso. Publicidad de abogados.",
+   "pagina": {
+    "hallazgos": 2,
+    "faltan": 2
+   },
+   "python": {
+    "hallazgos": 2,
+    "faltan": 2,
+    "reglas": [
+     "promesa",
+     "experto"
+    ]
+   }
+  }
+ },
+ "ficha_pp20": {
+  "axe": "0",
+  "consent": "4/4",
+  "gpc": "0",
+  "ads": "10/10",
+  "api": "6/6",
+  "lh": "100 · 100 · 100 · 100"
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 8,
+ "errores_js": 0,
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 12,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "estimador_igual_que_python": true,
+  "estimador_empieza_en_750_y_149": true,
+  "estimador_oculta_estados_a_contratistas": true,
+  "revisor_igual_que_python": true,
+  "revisor_ejemplo_correcto_ok": true,
+  "ficha_6_mediciones_de_pp20": true,
+  "enlaza_pp20_y_n09": true,
+  "jsonld_service_con_precios": true,
+  "documentos_servidos": true,
+  "html_sin_inline_para_csp": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}

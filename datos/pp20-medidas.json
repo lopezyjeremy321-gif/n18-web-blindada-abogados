@@ -1,0 +1,23 @@
+{
+ "axe_violaciones": 0,
+ "axe_paginas_x_temas": 21,
+ "consentimiento": [
+  4,
+  4
+ ],
+ "gpc_pixeles_publicidad": 0,
+ "gpc_ad_storage": "denied",
+ "publicidad_abogados": "10/10",
+ "api_formulario": [
+  6,
+  6
+ ],
+ "foco_tapado": 0,
+ "lighthouse_servicio": [
+  100,
+  100,
+  100,
+  100
+ ],
+ "lighthouse_fecha": "2026-12-01"
+}

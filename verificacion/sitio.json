@@ -1,0 +1,139 @@
+{
+ "axe": {
+  "/shielded-websites/ light": [],
+  "/es/web-blindada/ light": [],
+  "/ light": [],
+  "/es/ light": [],
+  "/shielded-websites/ dark": [],
+  "/es/web-blindada/ dark": [],
+  "/ dark": [],
+  "/es/ dark": []
+ },
+ "movil_sin_scroll_horizontal /shielded-websites/": true,
+ "movil_sin_scroll_horizontal /es/web-blindada/": true,
+ "movil_sin_scroll_horizontal /": true,
+ "movil_sin_scroll_horizontal /es/": true,
+ "estimador": {
+  "inicial": {
+   "montaje": "US$750",
+   "dias": "13 días hábiles",
+   "mensual": "US$149/mes",
+   "anio": "US$2.538"
+  },
+  "final": {
+   "montaje": "US$1.160",
+   "dias": "19 días hábiles",
+   "mensual": "US$149/mes",
+   "anio": "US$2.948"
+  },
+  "nota": "Dentro del paquete de US$600–1.200.",
+  "esperado": {
+   "montaje": 1160,
+   "a_medida": false,
+   "dias": 19,
+   "mensual": 149,
+   "primer_anio": 2948
+  },
+  "estados_oculto_contratista": true
+ },
+ "revisor": {
+  "malo": {
+   "pagina": {
+    "hallazgos": 7,
+    "faltan": 4,
+    "ok": false,
+    "resumen": "7 frases a revisar · faltan 4 avisos"
+   },
+   "python": {
+    "hallazgos": 7,
+    "faltan": 4,
+    "ok": false
+   }
+  },
+  "bueno": {
+   "pagina": {
+    "hallazgos": 0,
+    "faltan": 0,
+    "ok": true,
+    "resumen": "Sin frases de riesgo y con los avisos habituales. Aun así, lo revisa el abogado."
+   },
+   "python": {
+    "hallazgos": 0,
+    "faltan": 0,
+    "ok": true
+   }
+  },
+  "a_mano": {
+   "texto": "Somos especialistas en accidentes. Ganaremos su caso. Publicidad de abogados.",
+   "pagina": {
+    "hallazgos": 2,
+    "faltan": 2
+   },
+   "python": {
+    "hallazgos": 2,
+    "faltan": 2,
+    "reglas": [
+     "promesa",
+     "experto"
+    ]
+   }
+  }
+ },
+ "ficha": {
+  "axe": "0",
+  "consent": "4/4",
+  "gpc": "0",
+  "ads": "10/10",
+  "api": "6/6",
+  "lh": "100 · 100 · 100 · 100"
+ },
+ "jsonld": {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Web bilingüe «blindada» para despachos de abogados y contratistas hispanos",
+  "description": "Una web bilingüe EN/ES accesible (WCAG 2.2 AA), que respeta la privacidad (Consent Mode v2 + GPC), capta clientes con respuestas aprobadas por una persona y, en despachos, sigue los avisos de publicidad del colegio de abogados. US$600–1.200 de montaje + plan de cuidado de US$149/mes.",
+  "areaServed": "US",
+  "availableLanguage": [
+   "en",
+   "es"
+  ],
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Setup",
+    "priceCurrency": "USD",
+    "priceSpecification": {
+     "@type": "PriceSpecification",
+     "minPrice": 600,
+     "maxPrice": 1200,
+     "priceCurrency": "USD"
+    }
+   },
+   {
+    "@type": "Offer",
+    "name": "Care plan",
+    "price": 149,
+    "priceCurrency": "USD"
+   }
+  ],
+  "provider": {
+   "@type": "Person",
+   "name": "Jeremy López",
+   "email": "jeremy@jeiperdservices.com"
+  }
+ },
+ "archivos": {
+  "/docs/REGLAS-PUBLICIDAD-ABOGADOS.md": true,
+  "/docs/plantillas/AVISOS-ABOGADOS.md": true,
+  "/docs/plantillas/TEXTOS-CONTRATISTA.md": true,
+  "/docs/CONTRATO.md": true,
+  "/docs/CUESTIONARIO.md": true
+ },
+ "enlaces": {
+  "pp20": 3,
+  "n09": 1
+ },
+ "csp_inline": [],
+ "errores_js": [],
+ "axe_total": 0
+}

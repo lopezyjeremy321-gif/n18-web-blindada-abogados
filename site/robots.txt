@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://n18-web-blindada-abogados.vercel.app/sitemap.xml

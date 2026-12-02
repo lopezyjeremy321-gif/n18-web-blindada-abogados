@@ -1,0 +1,55 @@
+/* N18 · Web bilingüe blindada para abogados y contratistas. Identidad «expediente»: pergamino, tinta granate, sello de latón. Tokens en 3 capas. */
+@font-face{font-family:"Spectral";font-weight:600;font-display:swap;src:url(/fonts/Spectral-600.woff2) format("woff2")}
+@font-face{font-family:"Mulish";font-weight:400;font-display:swap;src:url(/fonts/Mulish-400.woff2) format("woff2")}
+@font-face{font-family:"Mulish";font-weight:700;font-display:swap;src:url(/fonts/Mulish-700.woff2) format("woff2")}
+@font-face{font-family:"Spline Sans Mono";font-weight:500;font-display:swap;src:url(/fonts/SplineSansMono-500.woff2) format("woff2")}
+/* Capa 1 · primitivos */
+:root{--parch-50:#f6f1e7;--parch-0:#fffdf8;--parch-100:#efe7d6;--parch-300:#d9cdb5;--ink-950:#1f1712;--ink-600:#5a4a3f;--ox-700:#8a1c2b;--ox-950:#2a0f14;--ox-900:#3a161c;--ox-600:#6b3a41;
+--brass-300:#e2b65c;--cream-50:#f8efe4;--cream-300:#e0cbbd;--red-700:#a3201a;--green-700:#1f6b3a;--night-950:#141011;--night-900:#1d1718;--night-800:#2a2123;--night-600:#4a3b3d;--rose-300:#f0a3ad;--green-300:#7fd69a;
+/* Capa 2 · semántica */
+--bg:var(--parch-50);--surface:var(--parch-0);--surface-2:var(--parch-100);--line:var(--parch-300);--text:var(--ink-950);--muted:var(--ink-600);--accent:var(--ox-700);--link:var(--ox-700);
+--danger:var(--red-700);--ok:var(--green-700);--focus:var(--ox-700);--hero-bg:var(--ox-950);--hero-text:var(--cream-50);--hero-muted:var(--cream-300);--hero-accent:var(--brass-300);--cell:var(--ox-900);--cell-line:var(--ox-600);
+/* Capa 3 · componentes */
+--radius:6px;--wrap:1140px;--btn-bg:var(--brass-300);--btn-text:var(--ox-950);--card-rule:var(--accent)}
+@media (prefers-color-scheme:dark){:root{--bg:var(--night-950);--surface:var(--night-900);--surface-2:var(--night-800);--line:var(--night-600);--text:#f3ebe4;--muted:#cdbdb3;--accent:var(--rose-300);--link:var(--rose-300);
+--danger:#ff9e96;--ok:var(--green-300);--focus:var(--brass-300);--hero-bg:#1a0a0d}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 "Mulish",system-ui,sans-serif}
+a{color:var(--link)}h1,h2,h3{font-family:"Spectral",Georgia,serif;font-weight:600;line-height:1.12;margin:0 0 .45em}h2{font-size:clamp(1.7rem,3.2vw,2.3rem)}h3{font-size:1.3rem}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:16px;top:12px;z-index:9;background:var(--surface);color:var(--text);padding:10px 14px;border-radius:8px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}section{padding:40px 0;border-top:1px solid var(--line)}.lead{max-width:70ch;color:var(--muted)}
+/* Hallmark: la «ficha de inspección» con las mediciones reales de PP20 y su sello */
+.hallmark{background:var(--hero-bg);color:var(--hero-text);border-bottom:6px double var(--hero-accent)}.hallmark a{color:var(--hero-text)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:var(--wrap);margin:0 auto;padding:22px 16px 0}
+.tag,.exp,.ficha .fuente,.sello,.mono{font-family:"Spline Sans Mono",monospace}.tag{font-size:.85rem;letter-spacing:.04em}
+.hero{max-width:var(--wrap);margin:0 auto;padding:26px 16px 44px}.exp{color:var(--hero-accent);font-size:.9rem;margin:0 0 12px}
+.hero h1{font-size:clamp(2.1rem,4.8vw,3.4rem);max-width:24ch}.hero>p{color:var(--hero-muted);max-width:66ch}
+.acciones{display:flex;flex-wrap:wrap;gap:10px}
+.ficha-h{font-size:1.4rem;margin:34px 0 12px;color:var(--hero-text)}
+.ficha{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--cell-line);border-radius:var(--radius);overflow:hidden}
+@media (max-width:860px){.ficha{grid-template-columns:repeat(2,1fr)}}@media (max-width:460px){.ficha{grid-template-columns:1fr}}
+.ficha li{background:var(--cell);padding:14px 16px;border:1px solid var(--cell-line);display:flex;flex-direction:column;gap:2px}
+.ficha .valor{font:600 2rem/1.1 "Spectral",Georgia,serif;color:var(--hero-accent)}.ficha .que{font-weight:700;color:var(--hero-text);line-height:1.3}.ficha .fuente{font-size:.76rem;color:var(--hero-muted)}
+.sello{display:inline-block;margin-top:14px;border:2px solid var(--hero-accent);color:var(--hero-accent);padding:6px 12px;border-radius:999px;font-size:.8rem;transform:rotate(-1.5deg)}
+.hallmark .sello a{color:var(--hero-accent)}
+.cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:var(--radius);border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.hallmark .cta{color:var(--btn-text)}.cta.sec{background:transparent;color:var(--link);border:1px solid currentColor}.hallmark .cta.sec{color:var(--hero-text)}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.tarjeta{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--card-rule);border-radius:var(--radius);padding:18px}.tarjeta p{margin:.3em 0}
+.incluye{padding-left:22px}.incluye li{margin-bottom:8px;max-width:75ch}.pasos{padding-left:22px}.pasos li{margin-bottom:10px;max-width:75ch}
+.cfg{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:start}@media (max-width:860px){.cfg{grid-template-columns:1fr}}
+.form-cfg{display:grid;gap:6px}.form-cfg label{font-weight:700;margin-top:8px}.form-cfg .cta{justify-self:start;margin-top:14px}.fila{display:grid;gap:6px}.fila[hidden]{display:none}
+input,select,textarea{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--muted);border-radius:var(--radius);padding:9px 10px;width:100%}textarea{min-height:9em;resize:vertical}
+.cfg-out{margin:0;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:var(--radius);padding:16px 18px;display:grid;gap:10px}
+.cfg-out div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.cfg-out dt{color:var(--muted)}.cfg-out dd{margin:0;font-weight:700;text-align:right}#e-montaje{font:600 2rem "Spectral",Georgia,serif}
+.cfg-out .nota{display:block;color:var(--muted);font-size:.9rem}
+.reglas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;padding:0;list-style:none}.reglas li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.botones{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.r-out{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px;min-height:4em}
+.r-ok{color:var(--ok);font-weight:700}.r-mal{color:var(--danger);font-weight:700}.r-sub{font-weight:700;margin-bottom:0}.r-lista{padding-left:22px;margin-top:6px}.r-lista li{margin-bottom:4px}
+.plan{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--card-rule);border-radius:var(--radius);padding:18px;max-width:760px}
+.plan .precio{margin:0 0 8px}.plan .precio b{font:600 2.4rem "Spectral",Georgia,serif}.plan ul{padding-left:20px;margin:0}
+.aviso{border-left:4px solid var(--accent);background:var(--surface);padding:10px 14px;max-width:75ch}
+.no{list-style:none;padding:0}.no li{padding-left:28px;position:relative;margin:8px 0;max-width:75ch}.no li::before{content:"✕";position:absolute;left:4px;color:var(--danger);font-weight:700}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}
