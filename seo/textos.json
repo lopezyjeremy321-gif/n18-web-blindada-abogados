@@ -1,0 +1,18 @@
+{
+  "/shielded-websites/": {
+    "title": "Bilingual EN/ES websites for law offices and contractors",
+    "description": "Accessible EN/ES website (WCAG 2.2 AA), private by default, with human-approved intake replies and bar-advertising notices. Setup US$600-1,200."
+  },
+  "/": {
+    "title": "Bilingual EN/ES websites for law offices and contractors",
+    "description": "Accessible EN/ES website (WCAG 2.2 AA), private by default, with human-approved intake replies and bar-advertising notices. Setup US$600-1,200."
+  },
+  "/es/web-blindada/": {
+    "title": "Web bilingüe para despachos de abogados y contratistas",
+    "description": "Web EN/ES accesible (WCAG 2.2 AA), privada por defecto, con respuestas aprobadas por una persona y avisos de publicidad del colegio. Montaje US$600-1.200."
+  },
+  "/es/": {
+    "title": "Web bilingüe para despachos de abogados y contratistas",
+    "description": "Web EN/ES accesible (WCAG 2.2 AA), privada por defecto, con respuestas aprobadas por una persona y avisos de publicidad del colegio. Montaje US$600-1.200."
+  }
+}
