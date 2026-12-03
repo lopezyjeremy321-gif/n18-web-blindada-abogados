@@ -6,5 +6,5 @@
 - [ ] Aprobar la prospección (`negocio/PROSPECCION.md`), elegir 20 despachos/contratistas para `negocio/CRM.csv` y añadir la dirección postal (CAN-SPAM). Nada se envía sin su OK.
 - [ ] Publicar los textos de Upwork/Workana/LinkedIn (`negocio/TEXTOS-PLATAFORMAS.md`).
 - [ ] Opcional: buscar un abogado de inmigración aliado que revise las plantillas (aporta credibilidad).
-- [ ] CI: el flujo está en `docs/ci/pruebas.yml` (el token no puede escribir `.github/workflows/`); copiarlo a mano para activarlo.
+- [x] CI: el flujo está en `docs/ci/pruebas.yml` (el token no puede escribir `.github/workflows/`); copiarlo a mano para activarlo. — **Hecho 2026-12-03**: workflow en `.github/workflows/`, primera ejecución en verde.
 - [ ] KPI a 60 días: 5 llamadas y 1 montaje vendido.
