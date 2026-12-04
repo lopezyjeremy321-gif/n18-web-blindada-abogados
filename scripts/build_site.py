@@ -55,16 +55,16 @@ def medidas() -> dict:
 
 T = {
     "en": {"path": "/shielded-websites/", "other": "/es/web-blindada/", "ol": "Español",
-           "title": "Bilingual “shielded” websites for Hispanic law offices and contractors",
-           "desc": "A bilingual EN/ES website that is accessible (WCAG 2.2 AA), respects privacy (Consent Mode v2 + GPC), captures leads with human-approved replies and, for law offices, follows the bar's advertising notices. US$600–1,200 setup + US$149/month care plan.",
+           "title": "Bilingual websites for law offices and contractors | Jeiperd",
+           "desc": "Accessible EN/ES websites (WCAG 2.2 AA) for law offices and contractors: private by default, bar advertising notices, US$600–1,200 setup. Get an estimate.",
            "skip": "Skip to content", "tag": "N18 · Shielded website", "exp": "File no. PP20 · measured, not promised",
-           "h1": "A bilingual website your Spanish-speaking clients can use, and that won't get your firm in trouble.",
+           "h1": "Bilingual English–Spanish websites for law offices and contractors",
            "hero": "For immigration, injury and family law offices and for contractors who serve clients in Spanish in the US: accessible, private by default, with an intake form where a person approves every reply, and with the bar-advertising notices built into the template.",
            "cta": "Estimate your website", "cta2": "Book 15 minutes",
            "ficha_h": "Inspection sheet of the reference build (PP20)",
-           "ficha": {"axe": ("accessibility violations (axe, WCAG 2.2 AA)", "{n} pages × light/dark"), "consent": ("consent scenarios passed", "undecided · accept · reject · GPC"),
+           "ficha": {"axe": ("accessibility violations (axe, WCAG 2.2 AA)", "{n} pages × light/dark"), "consent": ("consent scenarios passed", "undecided, accept, reject, GPC"),
                      "gpc": ("ad pixels fired with GPC on", "ad_storage = {s}"), "ads": ("bar-advertising checks (EN + ES)", "required notices present, banned claims absent"),
-                     "api": ("intake form API tests", "validation, honeypot, rate limit, no promises in drafts"), "lh": ("Lighthouse mobile, service page", "performance · accessibility · best practices · SEO, {f}")},
+                     "api": ("intake form API tests", "validation, honeypot, rate limit, no promises in drafts"), "lh": ("Lighthouse mobile, service page", "performance, accessibility, best practices, SEO ({f})")},
            "sello": "Source: PP20 results file", "demo_ley": "Law office demo", "demo_techo": "Roofing demo",
            "quien_h": "Who it is for",
            "quien": [("Law offices", "Immigration, personal injury and family firms with Spanish-speaking clients. The template carries the responsible attorney, licensed states, “attorney advertising” and “no attorney-client relationship” notices, in both languages, and never uses “notario”.", "ceiba"),
@@ -100,16 +100,16 @@ T = {
                    ("Who owns the site and the Google profile?", "You do. I work as an administrator, never as the owner, and you keep the code under your account.")],
            "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)"},
     "es": {"path": "/es/web-blindada/", "other": "/shielded-websites/", "ol": "English",
-           "title": "Web bilingüe «blindada» para despachos de abogados y contratistas hispanos",
-           "desc": "Una web bilingüe EN/ES accesible (WCAG 2.2 AA), que respeta la privacidad (Consent Mode v2 + GPC), capta clientes con respuestas aprobadas por una persona y, en despachos, sigue los avisos de publicidad del colegio de abogados. US$600–1.200 de montaje + plan de cuidado de US$149/mes.",
+           "title": "Web bilingüe para abogados y contratistas | Jeiperd",
+           "desc": "Web EN/ES accesible (WCAG 2.2 AA) para despachos y contratistas, privada por defecto, con avisos del colegio. Montaje US$600–1.200. Calcule su web.",
            "skip": "Saltar al contenido", "tag": "N18 · Web blindada", "exp": "Expediente PP20 · medido, no prometido",
-           "h1": "Una web bilingüe que sus clientes hispanos pueden usar y que no le mete en problemas con el colegio de abogados.",
+           "h1": "Web bilingüe español–inglés para despachos de abogados y contratistas",
            "hero": "Para despachos de inmigración, lesiones y familia y para contratistas que atienden a clientes en español en EE. UU.: accesible, privada por defecto, con un formulario en el que una persona aprueba cada respuesta, y con los avisos de publicidad de abogados dentro de la plantilla.",
            "cta": "Calcule su web", "cta2": "Agenda 15 minutos",
            "ficha_h": "Ficha de inspección del montaje de referencia (PP20)",
-           "ficha": {"axe": ("violaciones de accesibilidad (axe, WCAG 2.2 AA)", "{n} páginas × claro/oscuro"), "consent": ("escenarios de consentimiento superados", "sin decidir · aceptar · rechazar · GPC"),
+           "ficha": {"axe": ("violaciones de accesibilidad (axe, WCAG 2.2 AA)", "{n} páginas × claro/oscuro"), "consent": ("escenarios de consentimiento superados", "sin decidir, aceptar, rechazar, GPC"),
                      "gpc": ("píxeles de publicidad con GPC activado", "ad_storage = {s}"), "ads": ("comprobaciones de publicidad de abogados (EN + ES)", "avisos requeridos presentes, promesas ausentes"),
-                     "api": ("pruebas de la API del formulario", "validación, campo trampa, límite por IP, borradores sin promesas"), "lh": ("Lighthouse móvil, página del servicio", "rendimiento · accesibilidad · buenas prácticas · SEO, {f}")},
+                     "api": ("pruebas de la API del formulario", "validación, campo trampa, límite por IP, borradores sin promesas"), "lh": ("Lighthouse móvil, página del servicio", "rendimiento, accesibilidad, buenas prácticas, SEO ({f})")},
            "sello": "Fuente: resultados de PP20", "demo_ley": "Demo de despacho", "demo_techo": "Demo de techos",
            "quien_h": "Para quién es",
            "quien": [("Despachos de abogados", "Inmigración, lesiones personales y familia, con clientes que hablan español. La plantilla lleva el abogado responsable, los estados de licencia y los avisos de «publicidad de abogados» y «no crea una relación abogado-cliente» en los dos idiomas, y nunca usa «notario».", "ceiba"),
@@ -157,7 +157,7 @@ def head(lang, t):
 
 def ficha(lang, t, m) -> str:
     es = lang == "es"
-    lh = " · ".join(str(x) for x in m["lighthouse_servicio"])
+    lh = " / ".join(str(x) for x in m["lighthouse_servicio"])
     f = t["ficha"]
     filas = [("axe", str(m["axe_violaciones"]), f["axe"][1].format(n=m["axe_paginas_x_temas"])),
              ("consent", f'{m["consentimiento"][0]}/{m["consentimiento"][1]}', f["consent"][1]),
@@ -202,18 +202,18 @@ def page(lang: str, m: dict) -> str:
 <script type="application/ld+json">{js(ld)}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"en" if es else "es"}" lang="{"en" if es else "es"}">{t["ol"]}</a></div>
-<div class="hero"><p class="exp">{t["exp"]}</p><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
-<p class="acciones"><a class="cta" href="#estimador-h">{t["cta"]}</a><a class="cta sec" href="{CAL}">{t["cta2"]}</a></p>{ficha(lang, t, m)}</div></header>
+<div class="hero"><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
+<p class="acciones"><a class="cta" href="#estimador-h">{t["cta"]}</a> <a class="enlace-hero" href="{CAL}">{t["cta2"]}</a></p>{ficha(lang, t, m)}</div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-quien"><h2 id="h-quien">{t["quien_h"]}</h2><div class="dos">{quien}</div></section>
 <section aria-labelledby="h-inc"><h2 id="h-inc">{t["inc_h"]}</h2><ul class="incluye">{"".join(f"<li>{E(x)}</li>" for x in EST.INCLUYE[lang])}</ul></section>
 <section aria-labelledby="estimador-h"><h2 id="estimador-h">{t["est_h"]}</h2><p class="lead">{E(t["est_p"])}</p>
-<div class="cfg"><form id="estimador" class="form-cfg">{form}<button class="cta" type="submit">{t["est_btn"]}</button></form><dl class="cfg-out" aria-live="polite">{salida}</dl></div>
+<div class="cfg"><form id="estimador" class="form-cfg">{form}<button class="cta sec" type="submit">{t["est_btn"]}</button></form><dl class="cfg-out" aria-live="polite">{salida}</dl></div>
 <script type="application/json" id="datos-estimador">{js(datos_e)}</script></section>
 <section aria-labelledby="h-reg"><h2 id="h-reg">{t["reg_h"]}</h2><p class="lead">{E(t["reg_p"])}</p><ul class="reglas">{reglas}</ul>
 <h3 id="h-rev">{t["rev_h"]}</h3><p class="lead">{E(t["rev_p"])}</p>
 <div class="cfg"><form id="revisor" class="form-cfg" aria-labelledby="h-rev"><label for="r-texto">{t["rev_lbl"]}</label><textarea id="r-texto" name="texto" maxlength="5000"></textarea>
-<div class="botones"><button class="cta" type="submit">{t["rev_btn"]}</button><button class="cta sec" type="button" data-ejemplo="malo">{t["ej_malo"]}</button><button class="cta sec" type="button" data-ejemplo="bueno">{t["ej_bueno"]}</button></div></form>
+<div class="botones"><button class="cta sec" type="submit">{t["rev_btn"]}</button><button class="cta sec" type="button" data-ejemplo="malo">{t["ej_malo"]}</button><button class="cta sec" type="button" data-ejemplo="bueno">{t["ej_bueno"]}</button></div></form>
 <div class="r-out" id="r-salida" aria-live="polite"></div></div>
 <script type="application/json" id="datos-revisor">{js(datos_r)}</script></section>
 <section aria-labelledby="h-plan"><h2 id="h-plan">{t["plan_h"]}</h2><p class="lead">{E(t["plan_p"])}</p>

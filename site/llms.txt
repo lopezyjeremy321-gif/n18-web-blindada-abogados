@@ -1,10 +1,10 @@
-# Bilingual EN/ES websites for law offices and contractors
+# Bilingual websites for law offices and contractors
 
-> Accessible EN/ES website (WCAG 2.2 AA), private by default, with human-approved intake replies and bar-advertising notices. Setup US$600-1,200.
+> Accessible EN/ES websites (WCAG 2.2 AA) for law offices and contractors: private by default, bar advertising notices, US$600–1,200 setup. Get an estimate.
 
 ## Pages
-- [Bilingual EN/ES websites for law offices and contractors](https://n18-web-blindada-abogados.vercel.app/shielded-websites/): Accessible EN/ES website (WCAG 2.2 AA), private by default, with human-approved intake replies and bar-advertising notices. Setup US$600-1,200.
-- [Web bilingüe para despachos de abogados y contratistas](https://n18-web-blindada-abogados.vercel.app/es/web-blindada/): Web EN/ES accesible (WCAG 2.2 AA), privada por defecto, con respuestas aprobadas por una persona y avisos de publicidad del colegio. Montaje US$600-1.200.
+- [Bilingual websites for law offices and contractors | Jeiperd](https://n18-web-blindada-abogados.vercel.app/shielded-websites/): Accessible EN/ES websites (WCAG 2.2 AA) for law offices and contractors: private by default, bar advertising notices, US$600–1,200 setup. Get an estimate.
+- [Web bilingüe para abogados y contratistas | Jeiperd](https://n18-web-blindada-abogados.vercel.app/es/web-blindada/): Web EN/ES accesible (WCAG 2.2 AA) para despachos y contratistas, privada por defecto, con avisos del colegio. Montaje US$600–1.200. Calcule su web.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/

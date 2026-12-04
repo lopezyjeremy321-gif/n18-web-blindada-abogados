@@ -4,7 +4,7 @@
 @font-face{font-family:"Mulish";font-weight:700;font-display:swap;src:url(/fonts/Mulish-700.woff2) format("woff2")}
 @font-face{font-family:"Spline Sans Mono";font-weight:500;font-display:swap;src:url(/fonts/SplineSansMono-500.woff2) format("woff2")}
 /* Capa 1 · primitivos */
-:root{--parch-50:#f6f1e7;--parch-0:#fffdf8;--parch-100:#efe7d6;--parch-300:#d9cdb5;--ink-950:#1f1712;--ink-600:#5a4a3f;--ox-700:#8a1c2b;--ox-950:#2a0f14;--ox-900:#3a161c;--ox-600:#6b3a41;
+:root{--parch-50:#f4f4f3;--parch-0:#ffffff;--parch-100:#e9e8e6;--parch-300:#d3d1cd;--ink-950:#1f1712;--ink-600:#5a4a3f;--ox-700:#8a1c2b;--ox-950:#2a0f14;--ox-900:#3a161c;--ox-600:#6b3a41;
 --brass-300:#e2b65c;--cream-50:#f8efe4;--cream-300:#e0cbbd;--red-700:#a3201a;--green-700:#1f6b3a;--night-950:#141011;--night-900:#1d1718;--night-800:#2a2123;--night-600:#4a3b3d;--rose-300:#f0a3ad;--green-300:#7fd69a;
 /* Capa 2 · semántica */
 --bg:var(--parch-50);--surface:var(--parch-0);--surface-2:var(--parch-100);--line:var(--parch-300);--text:var(--ink-950);--muted:var(--ink-600);--accent:var(--ox-700);--link:var(--ox-700);
@@ -49,7 +49,9 @@ input,select,textarea{font:inherit;color:var(--text);background:var(--surface);b
 .r-ok{color:var(--ok);font-weight:700}.r-mal{color:var(--danger);font-weight:700}.r-sub{font-weight:700;margin-bottom:0}.r-lista{padding-left:22px;margin-top:6px}.r-lista li{margin-bottom:4px}
 .plan{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--card-rule);border-radius:var(--radius);padding:18px;max-width:760px}
 .plan .precio{margin:0 0 8px}.plan .precio b{font:600 2.4rem "Spectral",Georgia,serif}.plan ul{padding-left:20px;margin:0}
-.aviso{border-left:4px solid var(--accent);background:var(--surface);padding:10px 14px;max-width:75ch}
+.aviso{border:1px solid var(--accent);background:var(--surface);padding:10px 14px;max-width:75ch}
 .no{list-style:none;padding:0}.no li{padding-left:28px;position:relative;margin:8px 0;max-width:75ch}.no li::before{content:"✕";position:absolute;left:4px;color:var(--danger);font-weight:700}
 details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
 footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}
+.enlace-hero{align-self:center;font-weight:600;padding:12px 4px}
+.creem-pagos a.pago{display:inline-block;padding:10px 16px;border:2px solid currentColor;border-radius:6px;color:inherit;text-decoration:none;font-weight:600}

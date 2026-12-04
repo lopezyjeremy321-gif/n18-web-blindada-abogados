@@ -26,8 +26,8 @@ def ratio(a, b):
     return (la + 0.05) / (lb + 0.05)
 
 
-PARES = {"texto": ("#1f1712", "#f6f1e7"), "texto tarjeta": ("#1f1712", "#fffdf8"), "apagado": ("#5a4a3f", "#f6f1e7"), "apagado tarjeta": ("#5a4a3f", "#fffdf8"),
-         "enlace": ("#8a1c2b", "#f6f1e7"), "enlace tarjeta": ("#8a1c2b", "#fffdf8"), "peligro": ("#a3201a", "#fffdf8"), "ok": ("#1f6b3a", "#fffdf8"),
+PARES = {"texto": ("#1f1712", "#f4f4f3"), "texto tarjeta": ("#1f1712", "#ffffff"), "apagado": ("#5a4a3f", "#f4f4f3"), "apagado tarjeta": ("#5a4a3f", "#ffffff"),
+         "enlace": ("#8a1c2b", "#f4f4f3"), "enlace tarjeta": ("#8a1c2b", "#ffffff"), "peligro": ("#a3201a", "#ffffff"), "ok": ("#1f6b3a", "#ffffff"),
          "héroe": ("#f8efe4", "#2a0f14"), "héroe apagado": ("#e0cbbd", "#2a0f14"), "latón en héroe": ("#e2b65c", "#2a0f14"),
          "celda valor": ("#e2b65c", "#3a161c"), "celda texto": ("#f8efe4", "#3a161c"), "celda fuente": ("#e0cbbd", "#3a161c"), "botón": ("#2a0f14", "#e2b65c"),
          "oscuro texto": ("#f3ebe4", "#141011"), "oscuro tarjeta": ("#f3ebe4", "#1d1718"), "oscuro apagado": ("#cdbdb3", "#1d1718"), "oscuro apagado fondo": ("#cdbdb3", "#141011"),
@@ -133,7 +133,7 @@ class CabeceraPP20(unittest.TestCase):
         h = pagina.read_text(encoding="utf-8")
         self.assertIn(f'{m["consentimiento"][0]}/{m["consentimiento"][1]}', h)
         self.assertIn(m["publicidad_abogados"], h)
-        self.assertIn(" · ".join(str(x) for x in m["lighthouse_servicio"]), h)
+        self.assertIn(" / ".join(str(x) for x in m["lighthouse_servicio"]), h)
 
 
 class Textos(unittest.TestCase):

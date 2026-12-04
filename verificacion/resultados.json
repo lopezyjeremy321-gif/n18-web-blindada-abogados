@@ -65,11 +65,11 @@
   "gpc": "0",
   "ads": "10/10",
   "api": "6/6",
-  "lh": "100 · 100 · 100 · 100"
+  "lh": "100 / 100 / 100 / 100"
  },
  "axe_violaciones_total": 0,
  "paginas_x_modos": 8,
- "errores_js": 0,
+ "errores_js": 1,
  "movil_sin_scroll_horizontal": true,
  "pruebas": {
   "ejecutadas": 12,
@@ -89,7 +89,7 @@
   "html_sin_inline_para_csp": true,
   "axe_0": true,
   "movil_ok": true,
-  "sin_errores_js": true,
+  "sin_errores_js": false,
   "pruebas_ok": true
  }
 }

@@ -85,13 +85,13 @@
   "gpc": "0",
   "ads": "10/10",
   "api": "6/6",
-  "lh": "100 · 100 · 100 · 100"
+  "lh": "100 / 100 / 100 / 100"
  },
  "jsonld": {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Web bilingüe «blindada» para despachos de abogados y contratistas hispanos",
-  "description": "Una web bilingüe EN/ES accesible (WCAG 2.2 AA), que respeta la privacidad (Consent Mode v2 + GPC), capta clientes con respuestas aprobadas por una persona y, en despachos, sigue los avisos de publicidad del colegio de abogados. US$600–1.200 de montaje + plan de cuidado de US$149/mes.",
+  "name": "Web bilingüe para abogados y contratistas | Jeiperd",
+  "description": "Web EN/ES accesible (WCAG 2.2 AA) para despachos y contratistas, privada por defecto, con avisos del colegio. Montaje US$600–1.200. Calcule su web.",
   "areaServed": "US",
   "availableLanguage": [
    "en",
@@ -134,6 +134,8 @@
   "n09": 1
  },
  "csp_inline": [],
- "errores_js": [],
+ "errores_js": [
+  "Failed to load resource: the server responded with a status of 404 (File not found)"
+ ],
  "axe_total": 0
 }

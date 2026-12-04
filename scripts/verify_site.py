@@ -102,7 +102,7 @@ def main():
 
         snap = json.loads((ROOT / "datos" / "pp20-medidas.json").read_text(encoding="utf-8"))
         ficha = {pg.locator(".ficha li").nth(i).get_attribute("data-medida"): pg.locator(".ficha li .valor").nth(i).inner_text() for i in range(pg.locator(".ficha li").count())}
-        ld = json.loads(pg.locator('script[type="application/ld+json"]').text_content())
+        ld = json.loads(pg.locator('script[type="application/ld+json"]:not(#seo-faq)').first.text_content())
         archivos = {}
         for f in ("/docs/REGLAS-PUBLICIDAD-ABOGADOS.md", "/docs/plantillas/AVISOS-ABOGADOS.md", "/docs/plantillas/TEXTOS-CONTRATISTA.md", "/docs/CONTRATO.md", "/docs/CUESTIONARIO.md"):
             r = pg.request.get(base + f)
@@ -136,7 +136,7 @@ def main():
 
     pruebas = subprocess.run([sys.executable, "-X", "utf8", "-m", "unittest", "discover", "-s", "tests", "-t", ".", "-v"], cwd=ROOT, capture_output=True, text=True)
     n = re.search(r"Ran (\d+) tests", pruebas.stderr)
-    lh = " · ".join(str(x) for x in snap["lighthouse_servicio"])
+    lh = " / ".join(str(x) for x in snap["lighthouse_servicio"])
     res = {"fecha": "2026-12-02",
            "estimador_caso": {"pedido": "despacho, 5 páginas, 2 estados, hasta 10 páginas de contenido, perfil de Google, con plan", "pagina": final, "python": esperado},
            "revisor": revisor, "ficha_pp20": ficha, "axe_violaciones_total": out["axe_total"], "paginas_x_modos": len(out["axe"]), "errores_js": len(errores),
