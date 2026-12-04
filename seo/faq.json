@@ -1,0 +1,54 @@
+{
+  "/": [
+    {
+      "q": "How much does a bilingual English and Spanish website for an immigration law office cost?",
+      "a": "Setup is a US$600–1,200 package: in the estimator a law office starts at US$750 and a contractor at US$600, and extra pages, licensed states or content add to it. Above US$1,200 you get a custom quote; the optional care plan is US$149/month. Opening prices, confirmed in a 15-minute call."
+    },
+    {
+      "q": "How long does it take to build a bilingual website for a law firm or a contractor?",
+      "a": "The estimator starts at 10 business days, plus 3 days of attorney review for law offices, and adds days for extra pages, extra licensed states and content to rewrite or translate. The timeline is confirmed in the 15-minute call."
+    },
+    {
+      "q": "Will the website builder tell me what my state bar allows in attorney advertising?",
+      "a": "No. I don't give legal advice or decide what your state allows; the template builds in the usual notices and the responsible attorney reviews and approves every page before it is published. The ad-text reviewer on the page is not legal advice either."
+    },
+    {
+      "q": "Does the intake form reply to potential clients automatically?",
+      "a": "No. Every reply is a draft that a person approves, and the care plan includes a monthly test submission to confirm the form reaches the approval queue and nothing auto-replies."
+    },
+    {
+      "q": "Does the Spanish version of a law firm website use the word notario?",
+      "a": "No. Many Spanish speakers think a notario is a lawyer, and in the US a notary public cannot give legal advice, so the site never uses the word and says so plainly."
+    },
+    {
+      "q": "What do I need to give you to start a bilingual website for my roofing or HVAC company?",
+      "a": "A 15-minute call and the questionnaire about your services, states and existing content, then a fixed quote within the package with 50% to start. Contractor sites show your license number and insured status and use written warranty terms instead of vague promises."
+    }
+  ],
+  "/es/": [
+    {
+      "q": "¿Cuánto cuesta una web bilingüe en español e inglés para un despacho de abogados de inmigración?",
+      "a": "El montaje es un paquete de US$600–1.200: en la calculadora un despacho parte de US$750 y un contratista de US$600, y suman las páginas extra, los estados o el contenido. Por encima de US$1.200 hay cotización a medida; el plan de cuidado opcional cuesta US$149/mes. Precios de apertura, a confirmar en una llamada."
+    },
+    {
+      "q": "¿Cuánto tarda en estar lista la web bilingüe de un despacho de abogados o de un contratista?",
+      "a": "La calculadora parte de 10 días hábiles, más 3 días de revisión del abogado en los despachos, y suma días por páginas extra, estados de licencia adicionales y contenido que reescribir o traducir. El plazo se confirma en la llamada de 15 minutos."
+    },
+    {
+      "q": "¿La web me dice qué permite el colegio de abogados de mi estado en publicidad?",
+      "a": "No. No doy asesoría legal ni decido qué permite su estado; la plantilla trae los avisos habituales y el abogado responsable revisa y aprueba cada página antes de publicarla. El revisor de textos publicitarios de la página tampoco es asesoría legal."
+    },
+    {
+      "q": "¿El formulario de contacto responde solo a los posibles clientes?",
+      "a": "No. Cada respuesta es un borrador que aprueba una persona, y el plan de cuidado incluye un envío de prueba mensual para confirmar que el formulario llega a la cola de aprobación y que nada responde solo."
+    },
+    {
+      "q": "¿La versión en español de la web de un despacho usa la palabra notario?",
+      "a": "No. Muchos hispanohablantes creen que un notario es un abogado, y en EE. UU. un notary public no puede dar asesoría legal, así que la web nunca usa la palabra y lo aclara."
+    },
+    {
+      "q": "¿Qué necesita de mí para empezar la web bilingüe de mi empresa de techos o de aire acondicionado?",
+      "a": "Una llamada de 15 minutos y el cuestionario sobre sus servicios, estados y contenido existente; luego una cotización fija dentro del paquete con el 50 % al empezar. La web de un contratista muestra su número de licencia y seguro y pone las condiciones de garantía por escrito."
+    }
+  ]
+}
