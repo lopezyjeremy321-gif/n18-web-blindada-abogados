@@ -23,6 +23,182 @@
     {
       "q": "What do I need to give you to start a bilingual website for my roofing or HVAC company?",
       "a": "A 15-minute call and the questionnaire about your services, states and existing content, then a fixed quote within the package with 50% to start. Contractor sites show your license number and insured status and use written warranty terms instead of vague promises."
+    },
+    {
+      "q": "How many practice-area pages are included in the base price of a bilingual law firm website?",
+      "a": "Three service or practice-area pages are included, each in English and Spanish. Each extra page adds US$60 and one business day in the estimator, up to 10 pages."
+    },
+    {
+      "q": "How much more does a law firm website cost if our attorneys are licensed in several states?",
+      "a": "Each additional licensed state adds US$90 and two business days in the estimator, because it needs its own notices and checklist. The estimator goes up to 4 states."
+    },
+    {
+      "q": "What does it cost to rewrite or translate our existing website content into Spanish?",
+      "a": "In the estimator, up to 10 existing pages to rewrite or translate adds US$100 and one day; more than 10 pages adds US$200 and two days."
+    },
+    {
+      "q": "Can you also set up or tidy up our Google Business Profile?",
+      "a": "Yes, as an add-on of US$100 and one extra day in the estimator. You stay the owner of the profile; I work as an administrator."
+    },
+    {
+      "q": "What happens if the estimate for our website goes over US$1,200?",
+      "a": "Above US$1,200 the estimator shows a custom quote instead of a package price, and scope and price are set in the 15-minute call."
+    },
+    {
+      "q": "How is the setup of the bilingual website paid?",
+      "a": "The draft contract sets 50% on signing and 50% at launch. The care plan is billed monthly in advance through Creem."
+    },
+    {
+      "q": "Is there a minimum term for the US$149 care plan?",
+      "a": "The draft contract sets a 3-month minimum; after that you can cancel with 30 days' notice."
+    },
+    {
+      "q": "How much do you charge for website changes outside the care plan?",
+      "a": "Work outside the agreed scope is US$45 an hour, only with your written approval first. The care plan itself includes 2 hours of changes a month."
+    },
+    {
+      "q": "What does the care plan include besides the monthly consent and form tests?",
+      "a": "Everything in the N9 Plus care plan: backups with tested restore, updates in staging with rollback, uptime and TLS monitoring, a weekly axe scan, a monthly report in English and Spanish and 2 hours of changes."
+    },
+    {
+      "q": "How fast do you respond to problems with the website under the care plan?",
+      "a": "The draft contract sets a response time of 24 business hours. There is no 24/7 service."
+    },
+    {
+      "q": "Which notices does the law firm template show and where?",
+      "a": "Attorney advertising, the responsible attorney, licensed states, office location and a note that contacting the firm does not create an attorney-client relationship, in the footer and next to the form, in both languages."
+    },
+    {
+      "q": "Can our law firm website show past case results or settlements?",
+      "a": "Only if you choose to, and only inside a component that always carries the prior results notice. By default the questionnaire assumes no case results or testimonials."
+    },
+    {
+      "q": "Can the website call our attorneys experts or specialists?",
+      "a": "Not unless your state recognizes that specialization. The questionnaire asks for any recognized specialization and the official wording of any notice your state requires."
+    },
+    {
+      "q": "Why does the website avoid phrases like the best immigration lawyer?",
+      "a": "Comparisons that can't be verified are a common problem in attorney advertising, so the template leaves them out and the ad-text reviewer flags them. Whether a phrase is allowed is for the responsible attorney to decide."
+    },
+    {
+      "q": "Which rules govern lawyer advertising on a firm website in the US?",
+      "a": "Each state's rules of professional conduct; most follow ABA Model Rules 7.1 to 7.3, and Texas and Florida have their own, stricter procedures. Your attorney confirms the current version; this is not legal advice."
+    },
+    {
+      "q": "Does my law firm website have to be filed with the state bar for review?",
+      "a": "Some states have filing or review procedures for advertising. The questionnaire asks your attorney whether yours does, and the responsible attorney decides; I don't give legal advice."
+    },
+    {
+      "q": "Why does the site keep a copy of every published version?",
+      "a": "Several states ask firms to keep their ads for a period, so each published version is archived. The questionnaire asks how long your copies must be kept."
+    },
+    {
+      "q": "How do you make sure the Spanish page doesn't promise more than the English one?",
+      "a": "Both languages carry the same content, and a check compares them before publishing so the Spanish version can't say more than the English one."
+    },
+    {
+      "q": "What does the free attorney ad-text reviewer check?",
+      "a": "It flags promised outcomes, expert or specialist claims, unverifiable comparisons, the word notario, dollar results without a prior results notice and missing required notices. It runs in your browser, sends nothing and is not legal advice."
+    },
+    {
+      "q": "Does the ad-text reviewer flag a sentence that says we don't promise results?",
+      "a": "No, it ignores negated promises, so a disclaimer saying you don't promise an outcome is not flagged as a promise."
+    },
+    {
+      "q": "Does the intake form use a CAPTCHA to stop spam?",
+      "a": "No. It uses accessible validation, a honeypot field and a rate limit instead of a CAPTCHA, so people using screen readers can still contact you."
+    },
+    {
+      "q": "Who can read the messages that people send through the intake form?",
+      "a": "The messages are your data. I only see them to give support, don't use them for anything else and delete any copy I have when the contract ends."
+    },
+    {
+      "q": "What accessibility level does the bilingual website meet at delivery?",
+      "a": "It is delivered with 0 axe violations under WCAG 2.2 AA automated rules plus a keyboard and screen-reader review of the main paths, with a dated results report. Content you add later can change those results."
+    },
+    {
+      "q": "What results did the PP20 reference build measure?",
+      "a": "0 axe violations on 21 pages in light and dark mode, 4 of 4 consent scenarios passed, 0 ad pixels fired with GPC on, 10 of 10 bar-advertising checks and 6 of 6 intake form API tests."
+    },
+    {
+      "q": "How fast does the reference law firm website load on mobile?",
+      "a": "On 2026-12-01 the reference build's service page scored 100 in Lighthouse mobile for performance, accessibility, best practices and SEO. Your own site's scores are measured at delivery, not promised in advance."
+    },
+    {
+      "q": "Are the law office and roofing demos real businesses?",
+      "a": "No. Ceiba Immigration Law and Techos Yaque Roofing are fictional names used in the PP20 reference build."
+    },
+    {
+      "q": "What does Consent Mode v2 with everything denied by default mean for a law firm site?",
+      "a": "No analytics or ad storage happens until the visitor accepts, and if the browser sends Global Privacy Control, advertising stays denied. The care plan re-tests the banner every month."
+    },
+    {
+      "q": "Does the website include structured data for Google?",
+      "a": "Yes, LegalService structured data for law offices or the matching contractor type, with the same name, address and phone used everywhere."
+    },
+    {
+      "q": "What does a contractor website show to build trust without risky claims?",
+      "a": "Your state license number, insured status only if there is a current policy, a bilingual quote request form and written warranty terms with conditions instead of vague lifetime promises."
+    },
+    {
+      "q": "Do I have to show my contractor license number on the website?",
+      "a": "Some states, Florida for example, ask contractors to show their license number in advertising. The template has a place for it in the footer; check your state's licensing rules."
+    },
+    {
+      "q": "Can the contractor quote form give automatic price quotes?",
+      "a": "No. A person from your team reads every request, and the suggested text says there are no automatic quotes."
+    },
+    {
+      "q": "What information does the intake questionnaire ask a law office for?",
+      "a": "The responsible attorney and each attorney's licensed states, the current advertising rules your attorney confirmed, any recognized specialization, whether to show case results, fees to mention and how long to keep copies."
+    },
+    {
+      "q": "When does the timeline for building my website start counting?",
+      "a": "From the day you deliver the content, access and completed questionnaire. Delays in your approvals extend the timeline."
+    },
+    {
+      "q": "Is anything published on our website without the attorney's approval?",
+      "a": "No. The responsible attorney, or the owner for contractors, reviews and approves every text in each language in writing before it goes live."
+    },
+    {
+      "q": "What do I receive when the bilingual website launches?",
+      "a": "The live English and Spanish site, a report with the measured results and their date, and, if you chose it, the start of the care plan."
+    },
+    {
+      "q": "Do you write client reviews or testimonials for our website?",
+      "a": "No. I don't write reviews, testimonials or promised outcomes, and I don't promise Google rankings or legal compliance."
+    },
+    {
+      "q": "Is the website template open source?",
+      "a": "Yes, the base template is open source under the MIT license, and you own the domain, content and delivered code."
+    },
+    {
+      "q": "Does a personal injury firm fit this service, or only immigration lawyers?",
+      "a": "Immigration, personal injury and family law offices with Spanish-speaking clients are all target clients, along with roofing, remodeling and HVAC contractors."
+    },
+    {
+      "q": "Who is responsible if our website advertising breaks a bar rule?",
+      "a": "You are: the draft contract makes the client, and the responsible attorney, solely responsible for following bar or licensing rules. The templates and reviewer are aids, not a legal opinion."
+    },
+    {
+      "q": "What is the total cost of the website plus the care plan for the first year?",
+      "a": "The estimator adds the setup to 12 months of the US$149 care plan; for example, a US$750 law office setup comes to US$2,538 in the first year."
+    },
+    {
+      "q": "Do you work in Spanish with the law firm or contractor during the project?",
+      "a": "Yes, the call, questionnaire and monthly report work in English and Spanish, and I'm based in the Dominican Republic (UTC-4)."
+    },
+    {
+      "q": "What happens to the website if we cancel the care plan?",
+      "a": "The site, domain, content and delivered code are yours, so you keep them; the monthly checks, backups and updates of the care plan stop."
+    },
+    {
+      "q": "Can the website show attorney fees?",
+      "a": "Yes, if you want: the questionnaire asks which fees to mention and their conditions, and the responsible attorney approves the final wording."
+    },
+    {
+      "q": "Is the Texas non-specialization notice already written into the template?",
+      "a": "No. The template leaves a field for the official wording your state requires, which your attorney sends with the questionnaire."
     }
   ],
   "/es/": [
@@ -49,6 +225,182 @@
     {
       "q": "¿Qué necesita de mí para empezar la web bilingüe de mi empresa de techos o de aire acondicionado?",
       "a": "Una llamada de 15 minutos y el cuestionario sobre sus servicios, estados y contenido existente; luego una cotización fija dentro del paquete con el 50 % al empezar. La web de un contratista muestra su número de licencia y seguro y pone las condiciones de garantía por escrito."
+    },
+    {
+      "q": "¿Cuántas páginas de áreas de práctica incluye el precio base de la web bilingüe de un despacho?",
+      "a": "Incluye tres páginas de servicio o área de práctica, cada una en inglés y español. Cada página extra suma US$60 y un día hábil en la calculadora, hasta 10 páginas."
+    },
+    {
+      "q": "¿Cuánto más cuesta la web de un despacho si nuestros abogados tienen licencia en varios estados?",
+      "a": "Cada estado de licencia adicional suma US$90 y dos días hábiles en la calculadora, porque necesita sus propios avisos y lista de control. La calculadora llega hasta 4 estados."
+    },
+    {
+      "q": "¿Cuánto cuesta reescribir o traducir al español el contenido que ya tiene nuestra web?",
+      "a": "En la calculadora, hasta 10 páginas existentes para reescribir o traducir suman US$100 y un día; más de 10 páginas suman US$200 y dos días."
+    },
+    {
+      "q": "¿Puede también crear u ordenar nuestro Perfil de Empresa en Google?",
+      "a": "Sí, como complemento de US$100 y un día más en la calculadora. Usted sigue siendo el propietario del perfil; yo trabajo como administrador."
+    },
+    {
+      "q": "¿Qué pasa si la estimación de nuestra web pasa de US$1.200?",
+      "a": "Por encima de US$1.200 la calculadora muestra una cotización a medida en lugar del precio del paquete, y el alcance y el precio se fijan en la llamada de 15 minutos."
+    },
+    {
+      "q": "¿Cómo se paga el montaje de la web bilingüe?",
+      "a": "El contrato en borrador fija el 50 % al firmar y el 50 % al lanzar. El plan de cuidado se cobra cada mes por adelantado con Creem."
+    },
+    {
+      "q": "¿El plan de cuidado de US$149 tiene un plazo mínimo?",
+      "a": "El contrato en borrador fija un mínimo de 3 meses; después se puede cancelar con 30 días de aviso."
+    },
+    {
+      "q": "¿Cuánto cobra por cambios en la web que no entran en el plan de cuidado?",
+      "a": "El trabajo fuera del alcance acordado cuesta US$45 la hora, solo con su aprobación por escrito antes. El plan de cuidado ya incluye 2 horas de cambios al mes."
+    },
+    {
+      "q": "¿Qué incluye el plan de cuidado además de las pruebas mensuales del consentimiento y el formulario?",
+      "a": "Todo lo del plan Plus de N9: copias de seguridad con restauración probada, actualizaciones en staging con vuelta atrás, vigilancia de disponibilidad y TLS, revisión semanal con axe, informe mensual en español e inglés y 2 horas de cambios."
+    },
+    {
+      "q": "¿Con qué rapidez responde a problemas de la web dentro del plan de cuidado?",
+      "a": "El contrato en borrador fija un tiempo de respuesta de 24 horas laborables. No hay servicio 24/7."
+    },
+    {
+      "q": "¿Qué avisos muestra la plantilla del despacho y dónde aparecen?",
+      "a": "Publicidad de abogados, el abogado responsable, los estados de licencia, la ubicación de la oficina y que contactar no crea una relación abogado-cliente, en el pie de página y junto al formulario, en los dos idiomas."
+    },
+    {
+      "q": "¿La web de nuestro despacho puede mostrar resultados de casos o acuerdos anteriores?",
+      "a": "Solo si usted lo decide, y siempre dentro de un componente que lleva el aviso de resultados anteriores. Por defecto el cuestionario supone que no hay resultados de casos ni testimonios."
+    },
+    {
+      "q": "¿La web puede llamar expertos o especialistas a nuestros abogados?",
+      "a": "No, salvo que su estado reconozca esa especialización. El cuestionario pregunta por cualquier especialización reconocida y por la redacción oficial del aviso que exija su estado."
+    },
+    {
+      "q": "¿Por qué la web evita frases como «el mejor abogado de inmigración»?",
+      "a": "Las comparaciones que no se pueden verificar son un problema frecuente en la publicidad de abogados, así que la plantilla las deja fuera y el revisor de textos las marca. Si una frase está permitida lo decide el abogado responsable."
+    },
+    {
+      "q": "¿Qué reglas rigen la publicidad de abogados en la web de un despacho en EE. UU.?",
+      "a": "Las reglas de conducta profesional de cada estado; la mayoría sigue las Model Rules 7.1 a 7.3 de la ABA, y Texas y Florida tienen procedimientos propios más estrictos. Su abogado confirma la versión vigente; esto no es asesoría legal."
+    },
+    {
+      "q": "¿Hay que presentar la web de mi despacho al colegio de abogados del estado para revisión?",
+      "a": "Algunos estados tienen procedimientos de presentación o revisión de la publicidad. El cuestionario pregunta a su abogado si el suyo lo exige, y lo decide el abogado responsable; yo no doy asesoría legal."
+    },
+    {
+      "q": "¿Por qué la web guarda una copia de cada versión publicada?",
+      "a": "Varios estados piden a los despachos conservar su publicidad durante un tiempo, así que cada versión publicada se archiva. El cuestionario pregunta cuánto tiempo deben guardarse."
+    },
+    {
+      "q": "¿Cómo se asegura de que la página en español no prometa más que la de inglés?",
+      "a": "Los dos idiomas llevan el mismo contenido, y una comprobación los compara antes de publicar para que la versión en español no diga más que la inglesa."
+    },
+    {
+      "q": "¿Qué revisa el revisor gratuito de textos publicitarios de abogados?",
+      "a": "Marca promesas de resultado, afirmaciones de experto o especialista, comparaciones no verificables, la palabra notario, cifras de resultados sin aviso de resultados anteriores y avisos obligatorios que faltan. Corre en su navegador, no envía nada y no es asesoría legal."
+    },
+    {
+      "q": "¿El revisor marca una frase que dice que no prometemos resultados?",
+      "a": "No, ignora las promesas negadas, así que un aviso que dice que usted no promete un resultado no se marca como promesa."
+    },
+    {
+      "q": "¿El formulario de contacto usa CAPTCHA para frenar el spam?",
+      "a": "No. Usa validación accesible, un campo trampa (honeypot) y un límite de envíos en lugar de un CAPTCHA, para que quien usa lector de pantalla pueda contactarle igual."
+    },
+    {
+      "q": "¿Quién puede leer los mensajes que llegan por el formulario de contacto?",
+      "a": "Los mensajes son datos suyos. Yo solo los veo para dar soporte, no los uso para nada más y borro cualquier copia mía al terminar el contrato."
+    },
+    {
+      "q": "¿Qué nivel de accesibilidad tiene la web bilingüe al entregarla?",
+      "a": "Se entrega con 0 violaciones de axe con las reglas automáticas de WCAG 2.2 AA y una revisión con teclado y lector de pantalla de los recorridos principales, con un informe fechado. El contenido que usted añada después puede cambiar esos resultados."
+    },
+    {
+      "q": "¿Qué resultados midió la versión de referencia PP20?",
+      "a": "0 violaciones de axe en 21 páginas en modo claro y oscuro, 4 de 4 escenarios de consentimiento superados, 0 píxeles de anuncios con GPC activado, 10 de 10 revisiones de publicidad de abogados y 6 de 6 pruebas de la API del formulario."
+    },
+    {
+      "q": "¿Qué tan rápido carga en móvil la web de referencia del despacho?",
+      "a": "El 2026-12-01 la página de servicio de la versión de referencia sacó 100 en Lighthouse móvil en rendimiento, accesibilidad, buenas prácticas y SEO. Las cifras de su web se miden al entregar, no se prometen antes."
+    },
+    {
+      "q": "¿Las demos del despacho y de la empresa de techos son negocios reales?",
+      "a": "No. Ceiba Immigration Law y Techos Yaque Roofing son nombres ficticios de la versión de referencia PP20."
+    },
+    {
+      "q": "¿Qué significa Consent Mode v2 con todo denegado por defecto en la web de un despacho?",
+      "a": "No se guardan datos de analítica ni de publicidad hasta que el visitante acepta, y si el navegador envía Global Privacy Control, la publicidad sigue denegada. El plan de cuidado vuelve a probar el banner cada mes."
+    },
+    {
+      "q": "¿La web incluye datos estructurados para Google?",
+      "a": "Sí, datos estructurados LegalService para despachos o el tipo de contratista que corresponda, con el mismo nombre, dirección y teléfono en todas partes."
+    },
+    {
+      "q": "¿Qué muestra la web de un contratista para dar confianza sin afirmaciones arriesgadas?",
+      "a": "Su número de licencia del estado, que está asegurado solo si hay una póliza vigente, un formulario de cotización bilingüe y condiciones de garantía por escrito en lugar de promesas vagas «de por vida»."
+    },
+    {
+      "q": "¿Tengo que mostrar mi número de licencia de contratista en la web?",
+      "a": "Algunos estados, por ejemplo Florida, piden mostrar el número de licencia en la publicidad. La plantilla tiene un lugar para él en el pie de página; revise las reglas de licencias de su estado."
+    },
+    {
+      "q": "¿El formulario de cotización del contratista puede dar precios automáticos?",
+      "a": "No. Una persona de su equipo lee cada solicitud, y el texto sugerido dice que no hay cotizaciones automáticas."
+    },
+    {
+      "q": "¿Qué datos pide el cuestionario de entrada a un despacho de abogados?",
+      "a": "El abogado responsable y los estados de licencia de cada abogado, la versión vigente de las reglas de publicidad que confirmó su abogado, cualquier especialización reconocida, si se muestran resultados, los honorarios a mencionar y cuánto guardar las copias."
+    },
+    {
+      "q": "¿Desde cuándo empieza a contar el plazo para hacer mi web?",
+      "a": "Desde el día en que usted entrega el contenido, los accesos y el cuestionario completo. Los retrasos en sus aprobaciones alargan el plazo."
+    },
+    {
+      "q": "¿Se publica algo en nuestra web sin la aprobación del abogado?",
+      "a": "No. El abogado responsable, o el dueño en el caso de contratistas, revisa y aprueba por escrito cada texto en cada idioma antes de publicarlo."
+    },
+    {
+      "q": "¿Qué recibo cuando se lanza la web bilingüe?",
+      "a": "La web en inglés y español publicada, un informe con los resultados medidos y su fecha y, si lo eligió, el inicio del plan de cuidado."
+    },
+    {
+      "q": "¿Escribe usted reseñas o testimonios de clientes para nuestra web?",
+      "a": "No. No escribo reseñas, testimonios ni resultados prometidos, y no prometo posiciones en Google ni cumplimiento legal."
+    },
+    {
+      "q": "¿La plantilla de la web es de código abierto?",
+      "a": "Sí, la plantilla base es de código abierto con licencia MIT, y usted es dueño del dominio, el contenido y el código entregado."
+    },
+    {
+      "q": "¿Sirve para un despacho de lesiones personales o solo para abogados de inmigración?",
+      "a": "Los despachos de inmigración, lesiones personales y familia con clientes hispanohablantes son todos clientes objetivo, igual que los contratistas de techos, remodelación y aire acondicionado."
+    },
+    {
+      "q": "¿Quién responde si la publicidad de nuestra web incumple una regla del colegio?",
+      "a": "Usted: el contrato en borrador hace al cliente, y al abogado responsable, únicos responsables de seguir las reglas del colegio o de licencias. Las plantillas y el revisor son ayudas, no una opinión legal."
+    },
+    {
+      "q": "¿Cuánto cuesta en total la web más el plan de cuidado el primer año?",
+      "a": "La calculadora suma el montaje y 12 meses del plan de US$149; por ejemplo, un montaje de despacho de US$750 da US$2.538 el primer año."
+    },
+    {
+      "q": "¿Trabaja en español con el despacho o el contratista durante el proyecto?",
+      "a": "Sí, la llamada, el cuestionario y el informe mensual funcionan en español e inglés, y estoy en República Dominicana (UTC-4)."
+    },
+    {
+      "q": "¿Qué pasa con la web si cancelamos el plan de cuidado?",
+      "a": "La web, el dominio, el contenido y el código entregado son suyos, así que se los queda; se detienen las revisiones mensuales, las copias y las actualizaciones del plan."
+    },
+    {
+      "q": "¿La web puede mostrar los honorarios del abogado?",
+      "a": "Sí, si usted quiere: el cuestionario pregunta qué honorarios mencionar y con qué condiciones, y el abogado responsable aprueba la redacción final."
+    },
+    {
+      "q": "¿La plantilla ya trae escrito el aviso de no especialización de Texas?",
+      "a": "No. La plantilla deja un campo para la redacción oficial que exija su estado, que su abogado envía con el cuestionario."
     }
   ]
 }
