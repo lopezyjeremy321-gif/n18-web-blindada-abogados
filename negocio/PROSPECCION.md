@@ -16,14 +16,14 @@
 > Hi {{nombre}}, I noticed {{firma}} serves many Spanish-speaking clients, but the website is only in English {{o: "uses an automatic translation"}}.
 > I build bilingual EN/ES websites for law offices: accessible (WCAG 2.2 AA), private by default (Consent Mode v2 and Global Privacy Control), an intake form where your staff approves every reply, and the attorney-advertising notices built into the template. You approve every text; I don't give legal advice.
 > Here is a public demo with its measured results: {{url_pp20}}. Fixed price US$600–1,200 plus an optional US$149/month care plan.
-> If it's useful, 15 minutes: {{cal}}. If not, reply "no" and I won't write again. — Jeremy López · Jeiperd Solutions · [postal address]
+> If it's useful, 15 minutes: {{cal}}. If not, reply "no" and I won't write again. — Jeremy López · Jeiperd Solutions · Calle María Teresa Mirabal, Santo Domingo Este 11802, República Dominicana
 
 ## Correo · despacho (ES)
 **Asunto:** La versión en español de la web de {{firma}}
 > Hola {{nombre}}: vi que {{firma}} atiende a muchos clientes hispanos, pero su web solo está en inglés.
 > Construyo webs bilingües para despachos: accesibles (WCAG 2.2 AA), privadas por defecto, con un formulario en el que su equipo aprueba cada respuesta y con los avisos de publicidad de abogados en la plantilla. Usted aprueba cada texto; no doy asesoría legal.
 > Demo pública con resultados medidos: {{url_pp20}}. Precio cerrado de US$600–1.200 y plan de cuidado opcional de US$149/mes.
-> Si le sirve, 15 minutos: {{cal}}. Si no, responda «no» y no le vuelvo a escribir. — Jeremy López · Jeiperd Solutions · [dirección postal]
+> Si le sirve, 15 minutos: {{cal}}. Si no, responda «no» y no le vuelvo a escribir. — Jeremy López · Jeiperd Solutions · Calle María Teresa Mirabal, Santo Domingo Este 11802, República Dominicana
 
 ## Correo · contratista (ES)
 **Asunto:** Sus anuncios están en español; su web, no
