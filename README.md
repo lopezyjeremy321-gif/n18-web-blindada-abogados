@@ -1,5 +1,8 @@
 # N18 · Web bilingüe blindada para despachos de abogados y contratistas hispanos + plan de cuidado
 
+> **¿Lo quieres hecho en tu negocio?** Este repositorio es la demo de un servicio de Jeiperd Solutions:
+> [Web bilingüe para despachos y contratistas, desde $600](https://jeiperd-servicios.vercel.app/es/web-blindada/) · [English](https://jeiperd-servicios.vercel.app/shielded-website/)
+
 Servicio de Jeremy López (Jeiperd Solutions): web bilingüe EN/ES **accesible (WCAG 2.2 AA)**, **privada por defecto** (Consent Mode v2 + Global Privacy Control), con formulario de captación en el que **una persona aprueba cada respuesta** y, para despachos, con los **avisos de publicidad de abogados dentro de la plantilla**. **US$600–1.200 de montaje + plan de cuidado de US$149/mes** (plan N9 adaptado).
 
 Página: https://n18-web-blindada-abogados.vercel.app/es/web-blindada/ · English: https://n18-web-blindada-abogados.vercel.app/shielded-websites/
